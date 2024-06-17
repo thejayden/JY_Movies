@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html>
 <?php
-@$db = new mysqli('localhost', 'f32ee', 'f32ee', 'f32ee');
+@$db = new mysqli('host', 'user', 'pw', 'db' );
 
 if (mysqli_connect_errno()) {
   echo "Error: Could not connect to database.  Please try again later.";
@@ -23,23 +23,23 @@ $row2 = $result2->fetch_assoc();
 <title>Book Now - <?php echo $row1[1]; ?></title>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<link rel="stylesheet" href="../css/main.css">
+<link rel="stylesheet" href="./css/main.css">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Raleway">
 <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
-<link rel="stylesheet" href="../css/carousel.css">
-<link rel="stylesheet" href="../css/style.css">
+<link rel="stylesheet" href="./css/carousel.css">
+<link rel="stylesheet" href="./css/style.css">
 
 
 <body>
 
 <div class="top" >
     <div class="bar white card" id="myNavbar">
-      <a href="home.php" style="color: rgb(241, 212, 47); text-decoration: none; font-size: large; font-weight: bold;">
-        <img border="0" src="../images/others/pagelogo.jpg" width="75" height="60"> JY MOVIES</a>
+      <a href="index.php" style="color: rgb(241, 212, 47); text-decoration: none; font-size: large; font-weight: bold;">
+        <img border="0" src="./images/others/pagelogo.jpg" width="75" height="60"> JY MOVIES</a>
       <!-- Right-sided navbar links -->
       <div class="right "style="padding-top:10px" >
-        <a href="home.php" class="bar-item button">HOME</a>
-        <a href="movies.php" class="bar-item button"></i> MOVIES <img src="../images/others/bookhere.png" width="50" height="33"></a>
+        <a href="index.php" class="bar-item button">HOME</a>
+        <a href="movies.php" class="bar-item button"></i> MOVIES <img src="./images/others/bookhere.png" width="50" height="33"></a>
         <a href="cinema.php" class="bar-item button"></i> CINEMA</a>
         <a href="checkbooking.php" class="bar-item button"></i> CHECK BOOKING</a>
 
@@ -57,7 +57,7 @@ $row2 = $result2->fetch_assoc();
       <div class="moviebox2">
         <div class="movieimage">
           <?php echo '<img src="data:image/jpeg;base64,' . base64_encode($row1[3]) . '" width="315" height="auto" />' ?>
-          <!-- <img src="../images/movieshangchi.jpg" width="315" height="315"> -->
+          <!-- <img src="./images/movieshangchi.jpg" width="315" height="315"> -->
           <p><iframe width="315" height="200" frameBorder="0" allow="fullscreen;" src=<?php echo '"' . $row2["video"] . '">' ?> </iframe>
               <!-- Your browser does not support the video tag. -->
           </p>
@@ -118,13 +118,13 @@ $row2 = $result2->fetch_assoc();
           <th>Contact us:</th>
         </tr>
         <tr>
-          <th><a href="https://twitter.com"><img src="../images/others/twitter.png" width="30" height="30"></a>&nbsp;
-            <a href="https://instagram.com"><img src="../images/others/instagram.png" width="30" height="30"></a>&nbsp;
-            <a href="https://facebook.com"><img src="../images/others/facebook.png" width="30" height="30"></a>
+          <th><a href="https://twitter.com"><img src="./images/others/twitter.png" width="30" height="30"></a>&nbsp;
+            <a href="https://instagram.com"><img src="./images/others/instagram.png" width="30" height="30"></a>&nbsp;
+            <a href="https://facebook.com"><img src="./images/others/facebook.png" width="30" height="30"></a>
           </th>
           <th>
-          <a href="https://play.google.com"><img src="../images/others/appstore.png" width="100" height="40"></a> &nbsp;
-          <a href="https://apps.apple.com"> <img src="../images/others/appstore2.png" width="40" height="40"></a>
+          <a href="https://play.google.com"><img src="./images/others/appstore.png" width="100" height="40"></a> &nbsp;
+          <a href="https://apps.apple.com"> <img src="./images/others/appstore2.png" width="40" height="40"></a>
           </th>
           <th>jymovies@i.movies.com <br>
             working hours: 9am-2am daily<br>
@@ -135,7 +135,7 @@ $row2 = $result2->fetch_assoc();
   </footer>
 
 
-  <script type="text/javascript" src="../js/carousel.js">
+  <script type="text/javascript" src="./js/carousel.js">
   </script>
 </body>
 

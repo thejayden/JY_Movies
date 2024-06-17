@@ -1,7 +1,7 @@
 <?php
     header('Content-Type: application/json');
 
-    @$db = new mysqli('localhost', 'f32ee', 'f32ee', 'f32ee');
+    @$db = new mysqli('host', 'user', 'pw', 'db' );
 
     $date = $_POST["date"];
     $time = $_POST["time"];
@@ -18,7 +18,7 @@
     }
 
     mysqli_close($db);
-    $fp = fopen("../trash.txt","w");
+    $fp = fopen("./trash.txt","w");
     if (!$fp){
         $message = "Error writing to file. Try again later!" ;
     }else{
