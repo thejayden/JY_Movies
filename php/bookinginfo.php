@@ -8,7 +8,8 @@ $phone = $_POST['phone'];
 $email = $_POST['email'];
 // $_SESSION['bookid'];
 
-@$db = new mysqli('localhost', 'f32ee', 'f32ee', 'f32ee');
+require_once __DIR__ . '/config.php';
+@$db = new mysqli(DB_HOST, DB_USER, DB_PASS, DB_NAME);
 
 if (mysqli_connect_errno()) {
     echo "Error: Could not connect to database.  Please try again later.";
