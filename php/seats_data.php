@@ -1,7 +1,8 @@
 <?php
     header('Content-Type: application/json');
 
-    @$db = new mysqli('localhost', 'f32ee', 'f32ee', 'f32ee');
+    require_once __DIR__ . '/config.php';
+    @$db = new mysqli(DB_HOST, DB_USER, DB_PASS, DB_NAME);
 
     $date = $_POST["date"];
     $time = $_POST["time"];
